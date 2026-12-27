@@ -44,9 +44,10 @@ we discuss the approach, split the work and review each other. What that looks l
   [Google Play](https://play.google.com/store/apps/details?id=com.hudd.hudd) ·
   [Web](https://hudd.no/auth)
 - **[EEX Wallet](https://eexwallet.eu/)** — digital wallet for crypto: storage, exchange
-  between crypto and UAH / EUR / USD, fast transfers and business payments. I started the mobile
-  app alone, then worked in a team on the new version: biometrics, transactions, and a native
-  Android module that hides the screen in the background and blocks screenshots.
+  between crypto and UAH / EUR / USD, fast transfers and business payments. I was one of the
+  main developers in a team of four frontend engineers and mentored a junior: biometrics,
+  transactions, and a native Android module that hides the screen in the background and blocks
+  screenshots.
 
 **Built solo**
 
