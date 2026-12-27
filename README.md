@@ -1,10 +1,10 @@
 ### Hi, I'm Daniel 👋
 
-**Frontend & Mobile Engineer** · React · React Native · Next.js · TypeScript · Vinnytsia, Ukraine 🇺🇦
+**Frontend, Mobile & AI Fullstack Developer** · React · React Native · Next.js · TypeScript · Supabase · Vinnytsia, Ukraine 🇺🇦
 
-For 5+ years I've been shipping production web and mobile apps: a Nordic social network
-live on the App Store and Google Play, a crypto wallet, and websites for companies and a
-charity foundation. I care about interfaces that feel fast and polished, and about
+For about 5 years I've been shipping production web and mobile apps: a Nordic social network
+with 200,000+ users, a crypto wallet and exchange, and websites for companies and a charity
+foundation. Now I also build AI products end to end, from the database to the interface. I care about interfaces that feel fast and polished, and about
 codebases the next developer is happy to open.
 
 **AI is my everyday colleague.** I work side by side with Claude Code, and together we
@@ -33,13 +33,20 @@ we discuss the approach, split the work and review each other. What that looks l
 
 **In a product team**
 
-- **Hudd** — Nordic neighbourhood social network with users
-  verified by Nordic eID and a chronological, algorithm-free feed.
+- **Paradigma AI** (current, part-time) — multi-tenant B2B platform for sales teams, already used
+  by client companies. I work on the module system that switches paid features on per company,
+  email invitations and access roles, the platform admin panel, an internal CRM module with
+  warehouses and products, and the design system. *Next.js · TypeScript · Supabase*
+- **Hudd** — Nordic neighbourhood social network with 200,000+ users, verified by Nordic eID,
+  and a chronological, algorithm-free feed. I built 20+ screens of the React Native app:
+  onboarding, chats, posts, events and business accounts.
   [App Store](https://apps.apple.com/no/app/hudd-nordic-social-media/id6503947586) ·
   [Google Play](https://play.google.com/store/apps/details?id=com.hudd.hudd) ·
   [Web](https://hudd.no/auth)
 - **[EEX Wallet](https://eexwallet.eu/)** — digital wallet for crypto: storage, exchange
-  between crypto and UAH / EUR / USD, fast transfers and business payments.
+  between crypto and UAH / EUR / USD, fast transfers and business payments. I started the mobile
+  app alone, then worked in a team on the new version: biometrics, transactions, and a native
+  Android module that hides the screen in the background and blocks screenshots.
 
 **Built solo**
 
@@ -53,6 +60,14 @@ we discuss the approach, split the work and review each other. What that looks l
 
 #### 🧪 Own products
 
+- **[Drive CRM](https://github.com/DanielDzh/drive-crm-showcase)** — CRM for car salespeople that
+  keeps in touch with customers for years: scheduled follow-ups, two-way SMS, AI replies and
+  mandatory two-step sign-in. In daily use by a real salesperson.
+  *Next.js · TypeScript · Supabase (RLS, MFA) · Twilio · OpenAI · Web Push*
+- **[Jarvis](https://github.com/DanielDzh/jarvis-showcase)** — my personal AI assistant and daily
+  planner: goals, habits, iCloud calendar sync, a morning brief, and a chat with memory and voice.
+  I use it every day.
+  *Next.js · TypeScript · Supabase · Claude API · CalDAV · Web Push*
 - **[TalkMate](https://github.com/DanielDzh/talkmate-showcase)** — AI English conversation
   partner in Telegram. Talk by voice or text, get natural replies adapted to your level,
   plus corrections with explanations, role-play missions and spaced-repetition vocabulary.
@@ -75,6 +90,11 @@ we discuss the approach, split the work and review each other. What that looks l
   Worker with a database) that ping you 24 h and 3 h before a deadline.
   *React 19 · TypeScript · Vite · Moodle Web Services · Cloudflare Workers + D1 · grammY · Vitest · Playwright*
   **[→ Live site](https://moodle-dedlainy.tinyapp.workers.dev)**
+- **Taxi Journal** — shift journal for taxi drivers in Telegram and on the web: a live shift
+  timer, net income per hour and per kilometre, charging costs for electric cars, daily goals
+  and Excel export.
+  *Next.js 16 · TypeScript · Supabase · Telegram Mini App · grammY*
+  **[→ Open the bot](https://t.me/taxi_journal_bot)** · **[Website](https://taxi-journal.vercel.app)**
 
 ---
 
@@ -83,15 +103,15 @@ we discuss the approach, split the work and review each other. What that looks l
 | | |
 |---|---|
 | **Mobile** | React Native · Expo · Reanimated · NativeWind |
-| **Web** | Next.js · React · TypeScript · Tailwind CSS · i18n · SCSS |
+| **Web** | Next.js · React · TypeScript · Redux · React Query · Tailwind CSS · i18n · SCSS |
 | **3D & motion** | Three.js · Web Animations · Web Audio |
-| **Testing** | Jest · React Native Testing Library · Vitest |
-| **Backend & infra** | Node.js · PostgreSQL · Drizzle · SQLite · Docker · Vercel · VPS deployment |
-| **AI** | Claude Code · OpenAI API (structured outputs, Whisper) · TTS |
+| **Testing** | Vitest · Jest · React Native Testing Library |
+| **Backend & infra** | Node.js · PostgreSQL · Supabase · Drizzle · SQLite · Cloudflare Workers · Docker · GitHub Actions · Turborepo · Vercel |
+| **AI** | Claude Code · Claude API · OpenAI API (structured outputs, Whisper) · TTS |
 
 ---
 
 #### 📫 Let's talk
 
-Open to **Frontend / React Native** roles.
+Open to **Frontend / React Native / AI Fullstack** roles, remote.
 [LinkedIn](https://www.linkedin.com/in/daniel-dzhyzhula-b26817210/)
